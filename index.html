@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinora — Free Pinterest Pin Maker for Bloggers</title>
+<meta name="description" content="Turn any WordPress blog post into 10–15 ready-to-post Pinterest pins. Paste your post URL, pick your favorites, download. Free, no signup, no watermark.">
+<meta name="keywords" content="Pinterest pin maker, pin generator, Pinterest pin creator, blog pin maker, WordPress Pinterest pins, free pin maker, Pinterest marketing tool">
+<meta name="author" content="Pinora">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="pm7UAtokMKaETEVF8r7uchMddDDEyAzFwn6kvOVZhAM" />
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+<meta name="theme-color" content="#2E2129">
+<link rel="canonical" href="./" id="canonical">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pinora">
+<meta property="og:title" content="Pinora — Free Pinterest Pin Maker for Bloggers">
+<meta property="og:description" content="Turn any WordPress blog post into 10–15 ready-to-post Pinterest pins. Paste your post URL, pick your favorites, download. Free, no signup, no watermark.">
+<meta property="og:url" content="./" id="ogUrl">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pinora — Free Pinterest Pin Maker for Bloggers">
+<meta name="twitter:description" content="Turn any WordPress blog post into 10–15 ready-to-post Pinterest pins. Free, no signup, no watermark.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E2129'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23B08D57' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Pinora — Free Pinterest Pin Maker","applicationCategory":"DesignApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","description":"Turn any WordPress blog post into 10–15 ready-to-post Pinterest pins. Paste your post URL, pick your favorites, download. Free, no signup, no watermark.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":"1000x2000 Pinterest pins, collage layouts, custom pin title, JPG and WebP download, no watermark"}
+</script>
+<script>
+  // Canonical + OG URL always point to the live address, wherever this file is hosted.
+  (function(){var u=location.origin+location.pathname;var c=document.getElementById('canonical');if(c)c.href=u;var o=document.getElementById('ogUrl');if(o)o.content=u;})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--ivory:#FAF7F2;--espresso:#241A20;--plum:#2E2129;--berry:#9E4A63;--brass:#B08D57;--taupe:#A79B90;--line:#E7DED4;--muted:#5c4a52}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--espresso);line-height:1.6}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.12}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  section{padding:76px 0}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:2.4px;text-transform:uppercase;color:var(--berry);margin-bottom:12px}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 44px}
+  .section-head h2{font-size:42px}
+  .section-head p{color:var(--muted);margin-top:10px;font-size:17px}
+
+  /* ---------- nav ---------- */
+  nav{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;max-width:1160px;margin:0 auto}
+  .wordmark{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:600;white-space:nowrap}
+  .wordmark em{color:var(--brass);font-style:italic}
+  .nav-links{display:flex;gap:30px;font-size:15px;font-weight:500;letter-spacing:.6px;text-transform:uppercase}
+  .nav-links a:hover{color:var(--berry)}
+  .btn{display:inline-block;cursor:pointer;border:none;border-radius:999px;font-family:inherit;font-weight:600;transition:.2s;text-align:center}
+  .btn-berry{background:var(--berry);color:#fff;padding:12px 28px;font-size:15px}
+  .btn-berry:hover{background:#843c52;transform:translateY(-1px)}
+  .btn-brass{background:var(--brass);color:#fff;padding:15px 36px;font-size:16px}
+  .btn-brass:hover{background:#96754a;transform:translateY(-1px)}
+  .btn-ghost{background:transparent;border:1.5px solid var(--brass);color:var(--espresso);padding:12px 26px;font-size:15px}
+  .btn-ghost:hover{background:var(--brass);color:#fff}
+
+  /* ---------- hero ---------- */
+  .hero{background:linear-gradient(160deg,var(--plum) 0%,var(--espresso) 70%);color:var(--ivory);overflow:hidden}
+  .hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:84px 20px 92px;max-width:1160px;margin:0 auto}
+  .hero .eyebrow{color:var(--brass)}
+  .hero h1{font-size:58px}
+  .hero h1 em{color:var(--brass);font-style:italic}
+  .hero .sub{color:#d8cbbd;font-size:18px;margin:20px 0 32px;max-width:520px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .badge{border:1px solid rgba(176,141,87,.55);color:#ecdcc0;border-radius:999px;padding:7px 16px;font-size:13.5px;letter-spacing:.5px}
+  .badge b{color:#fff;font-weight:600}
+  /* decorative CSS pin mockups */
+  .mockups{position:relative;height:480px}
+  .pin{position:absolute;width:210px;height:420px;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);display:flex;flex-direction:column}
+  .pin .ph{flex:1}
+  .pin .band{padding:16px 14px;text-align:center}
+  .pin .band .t{font-weight:800;font-size:19px;line-height:1.2;letter-spacing:.4px}
+  .pin .band .s{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;margin-top:3px}
+  .pin-a{left:6%;top:26px;transform:rotate(-6deg)}
+  .pin-a .ph{background:linear-gradient(150deg,#7a1f2b,#9E4A63 55%,#d9a0ae)}
+  .pin-a .band{background:var(--ivory);color:var(--espresso);border-top:3px solid var(--brass)}
+  .pin-a .band .s{color:var(--berry)}
+  .pin-b{left:38%;top:0;transform:rotate(2deg);z-index:2;width:228px;height:456px}
+  .pin-b .ph{background:linear-gradient(160deg,#efe7da,#cdbfa9 60%,#a79B90)}
+  .pin-b .band{background:var(--plum);color:var(--ivory);border-top:3px solid var(--brass)}
+  .pin-b .band .s{color:var(--brass)}
+  .pin-c{right:0;top:44px;transform:rotate(7deg)}
+  .pin-c .ph{background:linear-gradient(150deg,#123c2e,#1f6a4d 55%,#7fb69b)}
+  .pin-c .band{background:var(--berry);color:#fff;border-top:3px solid var(--brass)}
+  .pin-c .band .s{color:#f3d9e0}
+
+  /* ---------- tool ---------- */
+  .panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px;box-shadow:0 18px 44px rgba(36,26,32,.08);max-width:860px;margin:0 auto}
+  .field{margin-bottom:18px}
+  label{display:block;font-size:13px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:var(--berry);margin-bottom:8px}
+  label .opt{color:var(--taupe);text-transform:none;letter-spacing:0;font-weight:500}
+  input[type=url],input[type=text]{width:100%;padding:15px 17px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:16px;background:var(--ivory);color:var(--espresso)}
+  input:focus,select:focus{outline:none;border-color:var(--brass)}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .row .grow{flex:1;min-width:240px}
+  select{padding:15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:16px;background:var(--ivory);color:var(--espresso)}
+  #go{padding:15px 38px;font-size:16px;border-radius:12px}
+  #go:disabled{opacity:.55;cursor:wait;transform:none}
+  #status{margin-top:16px;font-size:15px;color:var(--muted);min-height:22px}
+  #status.error{color:#b3261e}
+  #postInfo{display:none;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+  #postInfo h3{font-size:27px}
+  #postInfo p{color:var(--muted);margin-top:4px}
+  .toolbar{display:none;justify-content:space-between;align-items:center;margin:40px auto 16px;max-width:1160px;flex-wrap:wrap;gap:10px}
+  .toolbar h3{font-size:30px}
+  #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 8px 22px rgba(36,26,32,.06)}
+  .card img{width:100%;display:block;aspect-ratio:1/2;object-fit:cover}
+  .card .actions{display:flex;gap:8px;padding:12px}
+  .card .actions button{flex:1;padding:10px 6px;font-size:14px;border-radius:9px}
+  .dl{background:var(--espresso);color:var(--ivory)}
+  .dl:hover{background:var(--berry)}
+  .dl2{background:var(--ivory);border:1px solid var(--line);color:var(--espresso)}
+  .dl2:hover{border-color:var(--brass)}
+
+  /* ---------- steps & features ---------- */
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .step{background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:32px 28px;text-align:center}
+  .step .num{width:54px;height:54px;margin:0 auto 18px;border-radius:50%;background:var(--plum);color:var(--brass);font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:25px;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15.5px}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 28px;transition:.2s}
+  .feature:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(36,26,32,.09);border-color:var(--brass)}
+  .feature .ico{font-size:30px;margin-bottom:14px}
+  .feature h3{font-size:24px;margin-bottom:8px}
+  .feature p{color:var(--muted);font-size:15.5px}
+
+  /* ---------- faq ---------- */
+  .faq{max-width:820px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}
+  summary{cursor:pointer;padding:20px 24px;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';color:var(--brass);font-size:24px;font-weight:400;flex-shrink:0}
+  details[open] summary::after{content:'–'}
+  details .a{padding:0 24px 22px;color:var(--muted);font-size:15.5px}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--plum);color:#d8cbbd;padding:56px 0 34px;text-align:center}
+  footer .wordmark{color:var(--ivory);font-size:32px}
+  footer .tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:var(--brass);margin:8px 0 22px}
+  footer .links{display:flex;gap:26px;justify-content:center;font-size:14px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:26px;flex-wrap:wrap}
+  footer .links a:hover{color:#fff}
+  footer .copy{font-size:13.5px;color:var(--taupe);border-top:1px solid rgba(231,222,212,.16);padding-top:22px;max-width:1160px;margin:0 auto}
+
+  @media(max-width:900px){
+    .hero-in{grid-template-columns:1fr;padding:60px 20px 70px}
+    .hero h1{font-size:42px}
+    .mockups{height:400px;max-width:460px;margin:0 auto;width:100%}
+    .pin{width:168px;height:336px}.pin-b{width:184px;height:368px}
+    .steps,.features{grid-template-columns:1fr}
+    .nav-links{display:none}
+    section{padding:56px 0}
+    .section-head h2{font-size:34px}
+    .panel{padding:24px 20px}
+    #go{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="wordmark" href="#top">Pin<em>ora</em></a>
+    <div class="nav-links">
+      <a href="#tool">Tool</a>
+      <a href="#how">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn btn-berry" href="#tool">Make Pins</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow">Free Pinterest Pin Maker</p>
+      <h1>Turn One Blog Post Into <em>10–15 Pinterest Pins</em></h1>
+      <p class="sub">Paste your WordPress post URL and we will read your title and images, then design a full set of tall, save-worthy collage pins for you. Pick the ones you love and download them — ready to post.</p>
+      <a class="btn btn-brass" href="#tool">Create My Pins</a>
+      <div class="badges">
+        <span class="badge"><b>1000 × 2000</b> pin size</span>
+        <span class="badge"><b>No watermark</b></span>
+        <span class="badge"><b>Free</b> to use</span>
+        <span class="badge"><b>No signup</b> needed</span>
+      </div>
+    </div>
+    <div class="mockups" aria-hidden="true">
+      <div class="pin pin-a"><div class="ph"></div><div class="band"><div class="t">15 WINTER NAILS</div><div class="s">cozy &amp; classy ideas</div></div></div>
+      <div class="pin pin-b"><div class="ph"></div><div class="band"><div class="t">12 MILKY WHITE NAILS</div><div class="s">soft &amp; stunning</div></div></div>
+      <div class="pin pin-c"><div class="ph"></div><div class="band"><div class="t">10 GREEN FRENCH TIPS</div><div class="s">fresh inspiration</div></div></div>
+    </div>
+  </div>
+</header>
+
+<section id="tool">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The Tool</p>
+      <h2>Make Your Pins</h2>
+      <p>Give us your post link — and your own pin title if you like — and we will generate a fresh set of pin designs from your post images.</p>
+    </div>
+    <div class="panel">
+      <div class="field">
+        <label for="customTitle">Custom Pin Title <span class="opt">(optional — leave blank to use your post title)</span></label>
+        <input type="text" id="customTitle" placeholder="e.g. 15 Winter Nail Designs" maxlength="80">
+      </div>
+      <div class="field">
+        <label for="url">WordPress Post URL</label>
+        <div class="row">
+          <input type="url" id="url" class="grow" placeholder="https://yourblog.com/your-post-slug/">
+          <select id="count" title="How many pins">
+            <option value="10">10 pins</option>
+            <option value="12" selected>12 pins</option>
+            <option value="15">15 pins</option>
+          </select>
+          <button class="btn btn-berry" id="go">Make Pins</button>
+        </div>
+      </div>
+      <div id="status"></div>
+      <div id="postInfo"><h3 id="postTitle"></h3><p id="postMeta"></p></div>
+    </div>
+
+    <div class="toolbar" id="toolbar">
+      <h3>Your Pins</h3>
+      <button class="btn btn-ghost" id="dlAll">Download All (JPG)</button>
+    </div>
+    <div id="grid"></div>
+  </div>
+</section>
+
+<section class="alt" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Simple Process</p>
+      <h2>How It Works</h2>
+      <p>From published post to a full pin set in under a minute — no design software, no templates to wrestle with.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Paste Your Post URL</h3>
+        <p>Add the link to your published WordPress post. Want a different headline on the pin? Type your own custom title too.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>We Design 10–15 Pins</h3>
+        <p>The tool reads your post title and images, then builds tall collage pins in different layouts and color styles.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Download &amp; Post</h3>
+        <p>Pick your favorites and download them as JPG or WebP — or grab the whole set at once and schedule them on Pinterest.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Why Bloggers Love It</p>
+      <h2>Made for Pinterest Traffic</h2>
+      <p>Every pin follows the format that performs on Pinterest: tall, bold, and readable at a glance in the feed.</p>
+    </div>
+    <div class="features">
+      <div class="feature"><div class="ico">📌</div><h3>Perfect Pin Size</h3><p>Every pin is 1000 × 2000 pixels — the tall 1:2 ratio that takes up the most space in the Pinterest feed.</p></div>
+      <div class="feature"><div class="ico">🎨</div><h3>Fresh Designs Every Time</h3><p>Six collage layouts and six color styles rotate across your set, so no two pins look the same.</p></div>
+      <div class="feature"><div class="ico">✍️</div><h3>Your Title, Your Way</h3><p>Use your post title automatically, or write a custom pin headline with a number and keyword for search.</p></div>
+      <div class="feature"><div class="ico">🚫</div><h3>No Watermark, Ever</h3><p>Clean pins with no logo, no label, and nothing stamped on your images. They are yours, fully.</p></div>
+      <div class="feature"><div class="ico">⚡</div><h3>Fast &amp; Free</h3><p>No signup, no account, no waiting. Paste a link and your pin set is ready in seconds, right in your browser.</p></div>
+      <div class="feature"><div class="ico">⬇️</div><h3>JPG or WebP Download</h3><p>Download pins one by one in the format you prefer, or take the whole set with a single click.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Good to Know</p>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Which websites does the tool work with?</summary>
+        <div class="a">It works with published WordPress blog posts. Paste the full URL of a single post (not your homepage or a category page) and the tool reads its title and images through the WordPress REST API. Your post should contain at least 3 images for the collages to look their best.</div>
+      </details>
+      <details>
+        <summary>What size are the pins?</summary>
+        <div class="a">Every pin is 1000 × 2000 pixels, a tall 1:2 ratio. This is the format that displays largest in the Pinterest feed and is recommended for maximum saves and clicks.</div>
+      </details>
+      <details>
+        <summary>Is there a watermark on the pins?</summary>
+        <div class="a">No. There is no watermark, no logo, and no label of any kind on the pins you download. What you see is exactly what you get.</div>
+      </details>
+      <details>
+        <summary>Who owns the images in my pins?</summary>
+        <div class="a">The pins are built from the images already in your post, so ownership stays exactly as it was. Only use images you have the right to publish — your own photos, licensed stock, or images you created yourself. The tool does not check image rights for you.</div>
+      </details>
+      <details>
+        <summary>What format can I download?</summary>
+        <div class="a">Each pin can be downloaded as a JPG (best for uploading to Pinterest) or as a WebP (smaller file, great for your website). You can also download the full set of JPGs at once with the Download All button.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="wordmark">Pin<em>ora</em></div>
+    <p class="tag">Free tools for bloggers and creators.</p>
+    <div class="links">
+      <a href="#tool">Tool</a>
+      <a href="#how">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <p class="copy">© <span id="year"></span> Pinora · Free Pinterest Pin Maker · Pins are made from your own post images, right in your browser.</p>
+  </div>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const statusEl = $('#status');
+let pins = []; // {canvas, name}
+$('#year').textContent = new Date().getFullYear();
+
+const PALETTES = [
+  {banner:'#FAF7F2', text:'#241A20', accent:'#9E4A63', sub:'#B08D57'},
+  {banner:'#2E2129', text:'#FAF7F2', accent:'#B08D57', sub:'#E7DED4'},
+  {banner:'#9E4A63', text:'#FFFFFF', accent:'#FAF7F2', sub:'#F3D9E0'},
+  {banner:'#241A20', text:'#FAF7F2', accent:'#B08D57', sub:'#A79B90'},
+  {banner:'#B08D57', text:'#FFFFFF', accent:'#2E2129', sub:'#FAF7F2'},
+  {banner:'#FAF7F2', text:'#9E4A63', accent:'#241A20', sub:'#B08D57'},
+];
+const SUBLINES = ['ideas you will love','save this look','fresh inspiration','try this season','classy & pretty','your next manicure','trending right now','easy & elegant','for every occasion','looks to copy','soft & stunning','daily inspiration','pretty picks','must-try ideas','glow-up ready'];
+
+function setStatus(msg, err=false){ statusEl.textContent = msg; statusEl.className = err ? 'error' : ''; }
+
+/* ---------- fetch post ---------- */
+async function fetchJSON(url){
+  const tries = [url,
+    'https://api.allorigins.win/raw?url=' + encodeURIComponent(url),
+    'https://corsproxy.io/?url=' + encodeURIComponent(url)];
+  for (const t of tries){
+    try{ const r = await fetch(t); if(r.ok){ const j = await r.json(); if(j) return j; } }catch(e){}
+  }
+  return null;
+}
+
+async function getPost(postUrl){
+  const u = new URL(postUrl);
+  const slug = u.pathname.split('/').filter(Boolean).pop();
+  if(!slug) throw new Error('That URL does not look like a blog post link. Please paste a full post URL.');
+  const api = u.origin + '/wp-json/wp/v2/posts?slug=' + encodeURIComponent(slug) + '&_embed=1';
+  const data = await fetchJSON(api);
+  if(!data || !data.length) throw new Error('Post not found. Please check the URL — the post must be published on a WordPress site.');
+  const post = data[0];
+  const tmp = document.createElement('div');
+  tmp.innerHTML = post.title.rendered;
+  const title = tmp.textContent.trim();
+  tmp.innerHTML = post.content.rendered;
+  const imgs = [...tmp.querySelectorAll('img')]
+    .map(i => i.getAttribute('src'))
+    .filter(s => s && !/pinit|logo|icon|avatar/i.test(s))
+    .map(s => s.replace(/-\d+x\d+(\.\w+)(\?.*)?$/, '$1')); // full size
+  const uniq = [...new Set(imgs)];
+  if(uniq.length < 3) throw new Error('Your post needs at least 3 images to make collage pins. Found: ' + uniq.length);
+  return {title, images: uniq, slug};
+}
+
+/* ---------- image loading (proxy so canvas can export) ---------- */
+function loadImage(src){
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => resolve(img);
+    img.onerror = () => {
+      const p = new Image(); p.crossOrigin = 'anonymous';
+      p.onload = () => resolve(p);
+      p.onerror = reject;
+      p.src = 'https://images.weserv.nl/?url=' + encodeURIComponent(src.replace(/^https?:\/\//,''));
+    };
+    img.src = src;
+  });
+}
+
+/* ---------- drawing helpers ---------- */
+function drawCover(ctx, img, x, y, w, h){
+  const scale = Math.max(w / img.width, h / img.height);
+  const sw = w / scale, sh = h / scale;
+  const sx = (img.width - sw) / 2, sy = Math.max(0, (img.height - sh) * 0.32);
+  ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+}
+
+function wrapText(ctx, text, maxWidth){
+  const words = text.split(/\s+/); const lines = []; let line = '';
+  for(const w of words){
+    const test = line ? line + ' ' + w : w;
+    if(ctx.measureText(test).width > maxWidth && line){ lines.push(line); line = w; }
+    else line = test;
+  }
+  if(line) lines.push(line);
+  return lines.slice(0,3);
+}
+
+function headlineFromTitle(title){
+  let t = title.split(/[:|–—]/)[0].trim();
+  t = t.replace(/\s+/g,' ');
+  if(t.length > 42) t = t.slice(0,42).replace(/\s\S*$/,'');
+  return t.toUpperCase();
+}
+
+/* layouts: each returns banner rect; photos drawn around it */
+const LAYOUTS = [
+  // 2 top, banner, 1 big bottom
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W/2-4,760); drawCover(ctx,im[1],W/2+4,0,W/2-4,760); drawCover(ctx,im[2],0,1100,W,900); return {y:760,h:340}; },
+  // 1 hero top, banner, 2 bottom
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W,900); drawCover(ctx,im[1],0,1240,W/2-4,760); drawCover(ctx,im[2],W/2+4,1240,W/2-4,760); return {y:900,h:340}; },
+  // 4 grid, center banner box
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W/2-4,996); drawCover(ctx,im[1],W/2+4,0,W/2-4,996); drawCover(ctx,im[2],0,1004,W/2-4,996); drawCover(ctx,im[3],W/2+4,1004,W/2-4,996); return {y:800,h:400,box:true}; },
+  // 3 stacked, banner middle strip over seam
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W,700); drawCover(ctx,im[1],0,700,W,650); drawCover(ctx,im[2],0,1350,W,650); return {y:830,h:340}; },
+  // 1 big top, banner, 4 grid bottom
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W,820); const bw=W/2-4; drawCover(ctx,im[1],0,1160,bw,416); drawCover(ctx,im[2],W/2+4,1160,bw,416); drawCover(ctx,im[3],0,1584,bw,416); drawCover(ctx,im[4],W/2+4,1584,bw,416); return {y:820,h:340}; },
+  // single zoom photo, banner bottom
+  (ctx, im, W, H) => { drawCover(ctx,im[0],0,0,W,1660); return {y:1660,h:340}; },
+];
+
+function makePin(images, title, index){
+  const W = 1000, H = 2000;
+  const canvas = document.createElement('canvas'); canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#FAF7F2'; ctx.fillRect(0,0,W,H);
+
+  // rotate image selection so every pin looks different
+  const n = images.length;
+  const picked = [0,1,2,3,4].map(k => images[(index*2 + k) % n]);
+  const layout = LAYOUTS[index % LAYOUTS.length];
+  const banner = layout(ctx, picked, W, H);
+  const pal = PALETTES[index % PALETTES.length];
+
+  const bx = banner.box ? 60 : 0, bw = banner.box ? W-120 : W;
+  ctx.fillStyle = pal.banner; ctx.fillRect(bx, banner.y, bw, banner.h);
+  ctx.fillStyle = '#B08D57';
+  ctx.fillRect(bx, banner.y, bw, 6); ctx.fillRect(bx, banner.y + banner.h - 6, bw, 6);
+
+  const headline = headlineFromTitle(title);
+  let size = 96;
+  ctx.textAlign = 'center';
+  let lines;
+  do{
+    ctx.font = `800 ${size}px Jost, sans-serif`;
+    lines = wrapText(ctx, headline, bw - 90);
+    size -= 6;
+  }while(lines.length > 2 && size > 44);
+  ctx.fillStyle = pal.text;
+  const lineH = size + 14;
+  const startY = banner.y + (banner.h - (lines.length*lineH + 78)) / 2 + size;
+  lines.forEach((l,i) => ctx.fillText(l, W/2, startY + i*lineH));
+
+  ctx.font = 'italic 600 54px "Cormorant Garamond", serif';
+  ctx.fillStyle = pal.accent;
+  ctx.fillText(SUBLINES[index % SUBLINES.length], W/2, startY + lines.length*lineH + 52);
+  return canvas;
+}
+
+/* ---------- download ---------- */
+function download(canvas, name, type='image/jpeg'){
+  canvas.toBlob(blob => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = name;
+    a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }, type, 0.92);
+}
+
+/* ---------- main ---------- */
+$('#go').addEventListener('click', async () => {
+  const url = $('#url').value.trim();
+  const customTitle = $('#customTitle').value.trim();
+  if(!url){ setStatus('Please paste your WordPress post URL first.', true); return; }
+  const btn = $('#go'); btn.disabled = true;
+  $('#grid').innerHTML = ''; $('#toolbar').style.display = 'none'; pins = [];
+  try{
+    setStatus('Reading your post…');
+    const post = await getPost(url);
+    const pinTitle = customTitle || post.title;
+    $('#postTitle').textContent = post.title;
+    $('#postMeta').textContent = post.images.length + ' images found. Designing your pins…';
+    $('#postInfo').style.display = 'block';
+
+    setStatus('Loading images…');
+    const loaded = [];
+    for(const src of post.images){
+      try{ loaded.push(await loadImage(src)); }catch(e){}
+      if(loaded.length >= 15) break;
+    }
+    if(loaded.length < 3) throw new Error('The post images could not be loaded. Please try again.');
+
+    await document.fonts.ready;
+    const count = parseInt($('#count').value, 10);
+    const grid = $('#grid');
+    for(let i = 0; i < count; i++){
+      const canvas = makePin(loaded, pinTitle, i);
+      const name = post.slug + '-pin-' + (i+1);
+      pins.push({canvas, name});
+      const card = document.createElement('div'); card.className = 'card';
+      const img = document.createElement('img');
+      img.src = canvas.toDataURL('image/jpeg', 0.85); img.alt = 'Pin ' + (i+1);
+      const actions = document.createElement('div'); actions.className = 'actions';
+      const b1 = document.createElement('button'); b1.className = 'btn dl'; b1.textContent = 'Download JPG';
+      b1.onclick = () => download(canvas, name + '.jpg');
+      const b2 = document.createElement('button'); b2.className = 'btn dl2'; b2.textContent = 'WebP';
+      b2.onclick = () => download(canvas, name + '.webp', 'image/webp');
+      actions.append(b1, b2); card.append(img, actions); grid.append(card);
+    }
+    $('#toolbar').style.display = 'flex';
+    setStatus(count + ' pins are ready. Download the ones you love.');
+    $('#postMeta').textContent = post.images.length + ' images found · ' + count + ' pins created · size 1000 × 2000' + (customTitle ? ' · custom title used' : '');
+    $('#toolbar').scrollIntoView({behavior:'smooth', block:'start'});
+  }catch(e){
+    setStatus(e.message || 'Something went wrong. Please check the URL and try again.', true);
+  }finally{ btn.disabled = false; }
+});
+
+$('#dlAll').addEventListener('click', () => {
+  pins.forEach((p,i) => setTimeout(() => download(p.canvas, p.name + '.jpg'), i * 450));
+});
+
+$('#url').addEventListener('keydown', e => { if(e.key === 'Enter') $('#go').click(); });
+$('#customTitle').addEventListener('keydown', e => { if(e.key === 'Enter') $('#go').click(); });
+</script>
+</body>
+</html>
